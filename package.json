@@ -32,7 +32,7 @@
     "react-dom": "^18.3.1",
     "remark-html": "^16.0.1",
     "remark-parse": "^11.0.0",
-    "styled-components": "^6.6.0",
+    "styled-components": "^6.7.0",
     "unified": "^11.0.5"
   },
   "devDependencies": {
@@ -45,6 +45,7 @@
     "cookie": "^0.7.2",
     "path-to-regexp@0.1.12": "0.1.13",
     "tmp": "^0.2.6",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.5",
+    "serialize-javascript": "^7.1.3"
   }
 }
