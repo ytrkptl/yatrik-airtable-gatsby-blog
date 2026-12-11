@@ -13,7 +13,6 @@ body {
   -moz-osx-font-smoothing: grayscale;
   --bg: white;
   --textNormal: #222;
-  --textTitle: #222;
   --blogLink: rgb(66, 66, 248);
   --blogLinkHovered: blue;
   --borderDivLine: lightgray;
@@ -43,7 +42,6 @@ body.dark {
 
   --bg: rgb(37, 37, 37);
   --textNormal: rgb(211, 211, 211);
-  --textTitle: white;
   --blogLink: #f39ebc;
   --blogLinkHovered: #fd77a6;
   --borderDivLine: rgb(194, 165, 91);
