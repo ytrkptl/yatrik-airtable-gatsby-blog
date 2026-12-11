@@ -43,13 +43,9 @@ export const query = graphql`
   query ($slug: String!) {
     airtable(data: { slug: { eq: $slug } }) {
       data {
-        slug
         title
         author
         PostMarkdown
-        image {
-          url
-        }
         formattedDate
         fileType
         imageName

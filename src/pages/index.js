@@ -80,13 +80,8 @@ export const query = graphql`
           data {
             slug
             title
-            author
-            image {
-              url
-            }
             formattedDate
             excerpt
-            createdTime
             imageName
           }
           id
