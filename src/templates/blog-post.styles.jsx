@@ -41,14 +41,3 @@ export const BlogPostMarkdownOrOther = styled.div`
   min-height: 80vh;
   max-width: 100%;
 `;
-
-export const StyledExcerpt = styled.div`
-  width: 100%;
-  box-sizing: border-box;
-  line-height: 1.3em;
-
-  @media screen and (max-width: 600px) {
-    margin: 0px;
-    padding-left: 10px;
-  }
-`;
